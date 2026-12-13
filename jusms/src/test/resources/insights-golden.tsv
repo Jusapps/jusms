@@ -1,0 +1,127 @@
+# Real answers of on-device models (greedy, the app's prompt and grammar; tools: scratch eval) to made-up texts that arrived Tue 8 Dec 2026 10:00 IST.
+# model<TAB>text<TAB>want (y,m,d,h,min | allday:y,m,d | none)<TAB>raw answer (\n escaped)<TAB>seconds on a laptop CPU
+Llama-3.2-1B-Instruct-Q6_K	Dear Customer, your Volt Mobile technician visit is scheduled on 14-Dec-2026 between 10:00 AM - 12:00 PM. Ref VM88231.	2026,12,14,10,0	title: Volt Mobile technician visit\nwords: 14-Dec-2026 between 10:00 AM - 12:00 PM\ndate: 2026-12-14\ntime: 10:00	2.19
+Llama-3.2-1B-Instruct-Q6_K	Hi, can we meet tomorrow at 5 for coffee?	2026,12,9,17,0	title: none\nwords: none\ndate: 2026-12-09\ntime: 17:00	0.85
+Llama-3.2-1B-Instruct-Q6_K	Your appointment at City Clinic is confirmed for Thu, 10 Dec at 11:30 AM. Please arrive 15 min early.	2026,12,10,11,30	title: My appointment at City Clinic\nwords: Thu 10 Dec at 11:30 AM\ndate: 2026-12-10\ntime: 11:15	1.27
+Llama-3.2-1B-Instruct-Q6_K	ShopEasy: Your order will be delivered today by 9 PM. Track: shpe.in/x1	2026,12,8,21,0	title: Order delivery\nwords: today, 9 PM\ndate: 2023-12-01\ntime: 21:00	1.02
+Llama-3.2-1B-Instruct-Q6_K	Rs 1,250 debited from A/c XX1234 on 08-Dec-26 at 09:14. Not you? Call 18001234567	none	title: Debit from A/c XX1234\nwords: 08-Dec-26 at 09:14\ndate: 2026-12-08\ntime: 09:14	2.20
+Llama-3.2-1B-Instruct-Q6_K	Your OTP is 482913. Valid for 10 mins. Do not share.	none	title: OTP\nwords: 482913\ndate: 2023-09-01\ntime: 14:41	1.27
+Llama-3.2-1B-Instruct-Q6_K	Flight 6E 2041 BLR-DEL departs 15 Dec 06:40 hrs. Web check-in is open.	2026,12,15,6,40	title: Flight 6E 2041\nwords: BLR-DEL\ndate: 2026-12-15\ntime: 06:40	1.57
+Llama-3.2-1B-Instruct-Q6_K	Reminder: Parent-teacher meeting on Saturday at 10 am in Hall B.	2026,12,12,10,0	title: Parent-teacher meeting\nwords: Saturday at 10 am\ndate: 2026-02-26\ntime: 10:00	1.26
+Llama-3.2-1B-Instruct-Q6_K	Booked on 01 Dec. Your show is on 15 Dec at 7:00 pm, Screen 3.	2026,12,15,19,0	title: Show\nwords: Screen 3\ndate: 2026-12-01\ntime: 19:00	1.08
+Llama-3.2-1B-Instruct-Q6_K	Let's do dinner day after tomorrow around 8	2026,12,10,20,0	title: Dinner\nwords: Dinner\ndate: 2026-12-09\ntime: 20:00	0.90
+Llama-3.2-1B-Instruct-Q6_K	Interview scheduled for Friday 11th December, 3 PM onwards. Carry your ID.	2026,12,11,15,0	title: Interview\nwords: Friday 11th December at 3 PM onwards\ndate: 2023-12-11\ntime: 15:00	1.06
+Llama-3.2-1B-Instruct-Q6_K	Gas cylinder delivery slot: 9th Dec, morning 8-11. Keep the empty cylinder ready.	2026,12,9,8,0	title: Empty cylinder\nwords: 9th Dec at 08:11\ndate: 2026-12-09\ntime: 08:11	1.10
+Llama-3.2-1B-Instruct-Q6_K	Your electricity bill of Rs 1,840 is due on 20/12/2026. Pay at citypower.in	allday:2026,12,20	title: Electricity bill\nwords: 20/12/2026\ndate: 2026-12-20\ntime: none	1.01
+Llama-3.2-1B-Instruct-Q6_K	Thanks for visiting BookNook today! See you again.	none	title: BookNook\nwords: BookNook\ndate: 2023-12-08\ntime: 14:08	0.99
+Llama-3.2-1B-Instruct-Q6_K	Mom: call me when you reach, dinner at 8.30 tonight	2026,12,8,20,30	title: Dinner at 8:30 tonight\nwords: 8:30\ndate: 2026-12-08\ntime: 20:30	1.11
+Llama-3.2-1B-Instruct-Q6_K	Your cab is arriving at 6:15 AM tomorrow. Driver Ravi, KA01AB1234	2026,12,9,6,15	title: Driver\nwords: Ravi KA01AB1234\ndate: 2027-01-06\ntime: 06:15	1.03
+Llama-3.2-1B-Instruct-Q6_K	Meeting moved to 3:30 today, same room	2026,12,8,15,30	title: Meeting moved to 3:30\nwords: 3:30\ndate: 2026-12-08\ntime: 15:30	1.01
+Llama-3.2-1B-Instruct-Q6_K	Your BookNook parcel arrives Friday	allday:2026,12,11	title: BookNook parcel\nwords: Friday\ndate: 2026-12-08\ntime: 00:00	0.85
+Llama-3.2-1B-Instruct-Q6_K	Payment of Rs 499 received. Thank you for banking with us.	none	title: Payment of Rs 499\nwords: Rs 499\ndate: 2026-12-08\ntime: 00:00	0.97
+Llama-3.2-1B-Instruct-Q6_K	Doctor said come on 17/12 at 10, bring old reports	2026,12,17,10,0	title: Doctor's appointment\nwords: 17/12 at 10\ndate: 2023-12-17\ntime: 10:00	1.06
+Llama-3.2-1B-Instruct-Q6_K	Train 12627 departs SBC at 21:45 on 20-Dec. PNR 4512345678	2026,12,20,21,45	title: Train 12627\nwords: Train 12627\ndate: 2023-12-20\ntime: 21:45	0.99
+Llama-3.2-1B-Instruct-Q6_K	Your gym membership expires on 31 Dec 2026. Renew now.	allday:2026,12,31	title: Gym membership renewal\nwords: 31 Dec 2026\ndate: 2026-12-31\ntime: none	0.91
+Llama-3.2-1B-Instruct-Q6_K	Team lunch Friday 1pm at the usual place	2026,12,11,13,0	title: Team lunch\nwords: Fri 1pm at the usual place\ndate: 2026-03-01\ntime: 13:00	0.97
+Llama-3.2-1B-Instruct-Q6_K	Pls come by 4 tmrw, we'll leave together	2026,12,9,16,0	title: Come by\nwords: Pls come by\ndate: 2026-12-09\ntime: 04:00	0.94
+Llama-3.2-1B-Instruct-Q6_K	Your vaccination is due next Monday at 9:30 AM at Sunrise Clinic	2026,12,14,9,30	title: Vaccination\nwords: next Monday at 09:30\ndate: 2026-12-13\ntime: 09:30	0.99
+Qwen3.5-0.8B-Q4_K_M	Dear Customer, your Volt Mobile technician visit is scheduled on 14-Dec-2026 between 10:00 AM - 12:00 PM. Ref VM88231.	2026,12,14,10,0	title: Volt Mobile technician visit\nwords: 14-Dec-2026 between 10:00 AM - 12:00 PM\ndate: 2026-12-14\ntime: 10:00	3.16
+Qwen3.5-0.8B-Q4_K_M	Hi, can we meet tomorrow at 5 for coffee?	2026,12,9,17,0	title: Coffee meeting\nwords: tomorrow at 5 for coffee\ndate: 2026-12-08\ntime: 17:00	3.07
+Qwen3.5-0.8B-Q4_K_M	Your appointment at City Clinic is confirmed for Thu, 10 Dec at 11:30 AM. Please arrive 15 min early.	2026,12,10,11,30	title: Appointment at City Clinic\nwords: Thu, 10 Dec at 11:30 AM\ndate: 2026-12-10\ntime: 11:30	3.88
+Qwen3.5-0.8B-Q4_K_M	ShopEasy: Your order will be delivered today by 9 PM. Track: shpe.in/x1	2026,12,8,21,0	title: Order delivery\nwords: Today by 9 PM\ndate: 2026-12-08\ntime: 21:00	2.33
+Qwen3.5-0.8B-Q4_K_M	Rs 1,250 debited from A/c XX1234 on 08-Dec-26 at 09:14. Not you? Call 18001234567	none	title: Payment received\nwords: 08-Dec-26 at 09:14\ndate: 2026-12-08\ntime: 09:14	3.08
+Qwen3.5-0.8B-Q4_K_M	Your OTP is 482913. Valid for 10 mins. Do not share.	none	title: OTP verification\nwords: 482913, 10 mins, 10 minutes, 10 minutes, 10 minutes, 10 minutes, 10 minutes, 10,\ndate: 2026-12-08\ntime: 10:00	9.88
+Qwen3.5-0.8B-Q4_K_M	Flight 6E 2041 BLR-DEL departs 15 Dec 06:40 hrs. Web check-in is open.	2026,12,15,6,40	title: Flight 6E 2041 BLR-DEL\nwords: 15 Dec 2041 16:40 hrs\ndate: 2041-12-15\ntime: 16:40	5.32
+Qwen3.5-0.8B-Q4_K_M	Reminder: Parent-teacher meeting on Saturday at 10 am in Hall B.	2026,12,12,10,0	title: Parent-teacher meeting\nwords: Saturday 10 am in Hall B\ndate: 2026-08-20\ntime: 10:00	2.50
+Qwen3.5-0.8B-Q4_K_M	Booked on 01 Dec. Your show is on 15 Dec at 7:00 pm, Screen 3.	2026,12,15,19,0	title: Booked on 01 Dec\nwords: 01 Dec\ndate: 2026-12-01\ntime: 17:00	2.35
+Qwen3.5-0.8B-Q4_K_M	Let's do dinner day after tomorrow around 8	2026,12,10,20,0	title: Dinner day after tomorrow around 8\nwords: tomorrow around 8\ndate: 2026-12-09\ntime: 08:00	3.43
+Qwen3.5-0.8B-Q4_K_M	Interview scheduled for Friday 11th December, 3 PM onwards. Carry your ID.	2026,12,11,15,0	title: Interview scheduled\nwords: Friday 11th December, 3 PM onwards\ndate: 2026-12-11\ntime: 15:00	2.01
+Qwen3.5-0.8B-Q4_K_M	Gas cylinder delivery slot: 9th Dec, morning 8-11. Keep the empty cylinder ready.	2026,12,9,8,0	title: Gas cylinder delivery slot\nwords: 9th Dec morning 8-11\ndate: 2026-12-09\ntime: 08:00	1.80
+Qwen3.5-0.8B-Q4_K_M	Your electricity bill of Rs 1,840 is due on 20/12/2026. Pay at citypower.in	allday:2026,12,20	title: Electricity bill\nwords: 20/12/2026, 18:40\ndate: 2026-12-20\ntime: 18:40	2.47
+Qwen3.5-0.8B-Q4_K_M	Thanks for visiting BookNook today! See you again.	none	title: Thanks for visiting BookNook\nwords: today, BookNook, today, BookNook, today, BookNook, today, BookNook, today, BookN\ndate: 2026-12-08\ntime: 12:00	3.02
+Qwen3.5-0.8B-Q4_K_M	Mom: call me when you reach, dinner at 8.30 tonight	2026,12,8,20,30	title: Dinner at 8:30 PM\nwords: Dinner at 8:30 PM\ndate: 2026-12-08\ntime: 18:30	2.08
+Qwen3.5-0.8B-Q4_K_M	Your cab is arriving at 6:15 AM tomorrow. Driver Ravi, KA01AB1234	2026,12,9,6,15	title: Cab arrival\nwords: tomorrow, 6:15 AM\ndate: 2026-12-08\ntime: 06:15	1.78
+Qwen3.5-0.8B-Q4_K_M	Meeting moved to 3:30 today, same room	2026,12,8,15,30	title: Meeting moved to 3:30 today\nwords: 3:30 today\ndate: 2026-12-08\ntime: 03:30	2.86
+Qwen3.5-0.8B-Q4_K_M	Your BookNook parcel arrives Friday	allday:2026,12,11	title: BookNook parcel arrives\nwords: Friday, 2026-12-08, 16:00\ndate: 2026-12-08\ntime: 16:00	3.13
+Qwen3.5-0.8B-Q4_K_M	Payment of Rs 499 received. Thank you for banking with us.	none	title: Payment received\nwords: 2026-12-08 16:00\ndate: 2026-12-08\ntime: 16:00	2.84
+Qwen3.5-0.8B-Q4_K_M	Doctor said come on 17/12 at 10, bring old reports	2026,12,17,10,0	title: Appointment\nwords: 17/12 at 10\ndate: 2026-12-17\ntime: 10:00	2.76
+Qwen3.5-0.8B-Q4_K_M	Train 12627 departs SBC at 21:45 on 20-Dec. PNR 4512345678	2026,12,20,21,45	title: Train 12627\nwords: 20-Dec. 21:45\ndate: 2026-12-20\ntime: 21:45	2.72
+Qwen3.5-0.8B-Q4_K_M	Your gym membership expires on 31 Dec 2026. Renew now.	allday:2026,12,31	title: Gym membership renewal\nwords: 31 Dec 2026\ndate: 2026-12-31\ntime: 12:00	2.01
+Qwen3.5-0.8B-Q4_K_M	Team lunch Friday 1pm at the usual place	2026,12,11,13,0	title: Team lunch Friday 1pm at the usual place\nwords: Friday 1pm at the usual place\ndate: 2026-12-08\ntime: 13:00	2.15
+Qwen3.5-0.8B-Q4_K_M	Pls come by 4 tmrw, we'll leave together	2026,12,9,16,0	title: meeting, in a few words\nwords: 4:00 PM tomorrow\ndate: 2026-12-08\ntime: 16:00	1.88
+Qwen3.5-0.8B-Q4_K_M	Your vaccination is due next Monday at 9:30 AM at Sunrise Clinic	2026,12,14,9,30	title: vaccination due\nwords: Monday 2026-12-08 9:30 AM\ndate: 2026-12-08\ntime: 09:30	2.01
+Qwen3.5-0.8B-Q8_0	Dear Customer, your Volt Mobile technician visit is scheduled on 14-Dec-2026 between 10:00 AM - 12:00 PM. Ref VM88231.	2026,12,14,10,0	title: Volt Mobile technician visit\nwords: 14-Dec-2026 between 10:00 AM - 12:00 PM\ndate: 2026-12-14\ntime: 10:00	3.68
+Qwen3.5-0.8B-Q8_0	Hi, can we meet tomorrow at 5 for coffee?	2026,12,9,17,0	title: Coffee meeting\nwords: tomorrow at 5\ndate: 2026-12-09\ntime: 05:00	2.80
+Qwen3.5-0.8B-Q8_0	Your appointment at City Clinic is confirmed for Thu, 10 Dec at 11:30 AM. Please arrive 15 min early.	2026,12,10,11,30	title: Appointment at City Clinic\nwords: Thu, 10 Dec at 11:30 AM\ndate: 2026-12-10\ntime: 11:30	3.17
+Qwen3.5-0.8B-Q8_0	ShopEasy: Your order will be delivered today by 9 PM. Track: shpe.in/x1	2026,12,8,21,0	title: Order will be delivered\nwords: Today by 9 PM\ndate: 2026-12-08\ntime: 21:00	2.70
+Qwen3.5-0.8B-Q8_0	Rs 1,250 debited from A/c XX1234 on 08-Dec-26 at 09:14. Not you? Call 18001234567	none	title: Rs 1,250 debited from A/c XX1234\nwords: 08-Dec-26 at 09:14\ndate: 2026-12-08\ntime: 09:14	3.91
+Qwen3.5-0.8B-Q8_0	Your OTP is 482913. Valid for 10 mins. Do not share.	none	title: OTP\nwords: 482913\ndate: 2026-12-08\ntime: 16:15	4.40
+Qwen3.5-0.8B-Q8_0	Flight 6E 2041 BLR-DEL departs 15 Dec 06:40 hrs. Web check-in is open.	2026,12,15,6,40	title: Flight 6E 2041 BLR-DEL departs\nwords: 15 Dec 06:40 hrs\ndate: 2026-12-15\ntime: 16:40	5.10
+Qwen3.5-0.8B-Q8_0	Reminder: Parent-teacher meeting on Saturday at 10 am in Hall B.	2026,12,12,10,0	title: Parent-teacher meeting\nwords: Saturday at 10 am\ndate: 2026-12-08\ntime: 10:00	7.56
+Qwen3.5-0.8B-Q8_0	Booked on 01 Dec. Your show is on 15 Dec at 7:00 pm, Screen 3.	2026,12,15,19,0	title: Show at Screen 3\nwords: 01 Dec. Your show is on 15 Dec at 7:00 pm\ndate: 2026-12-01\ntime: 19:00	8.47
+Qwen3.5-0.8B-Q8_0	Let's do dinner day after tomorrow around 8	2026,12,10,20,0	title: Dinner\nwords: tomorrow around 8\ndate: 2026-12-09\ntime: 08:00	5.71
+Qwen3.5-0.8B-Q8_0	Interview scheduled for Friday 11th December, 3 PM onwards. Carry your ID.	2026,12,11,15,0	title: Interview scheduled\nwords: Friday 11th December, 3 PM onwards\ndate: 2026-12-11\ntime: 15:00	3.72
+Qwen3.5-0.8B-Q8_0	Gas cylinder delivery slot: 9th Dec, morning 8-11. Keep the empty cylinder ready.	2026,12,9,8,0	title: Gas cylinder delivery\nwords: 9th Dec morning 8-11\ndate: 2026-12-09\ntime: 08:00	4.02
+Qwen3.5-0.8B-Q8_0	Your electricity bill of Rs 1,840 is due on 20/12/2026. Pay at citypower.in	allday:2026,12,20	title: Electricity bill\nwords: 20/12/2026\ndate: 2026-12-20\ntime: 16:00	5.28
+Qwen3.5-0.8B-Q8_0	Thanks for visiting BookNook today! See you again.	none	title: Thanks for visiting BookNook\nwords: Today\ndate: 2026-12-08\ntime: 00:00	3.30
+Qwen3.5-0.8B-Q8_0	Mom: call me when you reach, dinner at 8.30 tonight	2026,12,8,20,30	title: Dinner at 8:30 PM\nwords: Dinner at 8:30 PM\ndate: 2026-12-08\ntime: 20:30	8.64
+Qwen3.5-0.8B-Q8_0	Your cab is arriving at 6:15 AM tomorrow. Driver Ravi, KA01AB1234	2026,12,9,6,15	title: Cab arriving at 6:15 AM\nwords: tomorrow, 6:15 AM\ndate: 2026-12-09\ntime: 06:15	10.79
+Qwen3.5-0.8B-Q8_0	Meeting moved to 3:30 today, same room	2026,12,8,15,30	title: Meeting moved to 3:30 today\nwords: 3:30 today\ndate: 2026-12-08\ntime: 15:30	8.63
+Qwen3.5-0.8B-Q8_0	Your BookNook parcel arrives Friday	allday:2026,12,11	title: BookNook parcel arrives\nwords: Friday\ndate: 2026-12-08\ntime: 17:00	6.56
+Qwen3.5-0.8B-Q8_0	Payment of Rs 499 received. Thank you for banking with us.	none	title: Payment received\nwords: 499 received\ndate: 2026-12-08\ntime: 12:00	4.16
+Qwen3.5-0.8B-Q8_0	Doctor said come on 17/12 at 10, bring old reports	2026,12,17,10,0	title: Appointment\nwords: 17/12 at 10\ndate: 2026-12-17\ntime: 10:00	5.33
+Qwen3.5-0.8B-Q8_0	Train 12627 departs SBC at 21:45 on 20-Dec. PNR 4512345678	2026,12,20,21,45	title: Train 12627\nwords: 20-Dec\ndate: 2026-12-20\ntime: 23:45	4.87
+Qwen3.5-0.8B-Q8_0	Your gym membership expires on 31 Dec 2026. Renew now.	allday:2026,12,31	title: Gym membership expires\nwords: 31 Dec 2026\ndate: 2026-12-31\ntime: 12:00	4.03
+Qwen3.5-0.8B-Q8_0	Team lunch Friday 1pm at the usual place	2026,12,11,13,0	title: Team lunch Friday 1pm at the usual place\nwords: Friday 1pm at the usual place\ndate: 2026-12-08\ntime: 13:00	8.35
+Qwen3.5-0.8B-Q8_0	Pls come by 4 tmrw, we'll leave together	2026,12,9,16,0	title: Call to action\nwords: 4 tmrw, we'll leave together\ndate: 2026-12-08\ntime: 16:00	5.38
+Qwen3.5-0.8B-Q8_0	Your vaccination is due next Monday at 9:30 AM at Sunrise Clinic	2026,12,14,9,30	title: vaccination due\nwords: next Monday at 9:30 AM\ndate: 2026-12-08\ntime: 09:30	4.01
+Qwen3.5-2B-Q4_K_M	Dear Customer, your Volt Mobile technician visit is scheduled on 14-Dec-2026 between 10:00 AM - 12:00 PM. Ref VM88231.	2026,12,14,10,0	title: Volt Mobile technician visit\nwords: 14-Dec-2026 between 10:00 AM - 12:00 PM\ndate: 2026-12-14\ntime: 10:00	3.79
+Qwen3.5-2B-Q4_K_M	Hi, can we meet tomorrow at 5 for coffee?	2026,12,9,17,0	title: Coffee meeting\nwords: tomorrow at 5\ndate: 2026-12-09\ntime: 17:00	2.85
+Qwen3.5-2B-Q4_K_M	Your appointment at City Clinic is confirmed for Thu, 10 Dec at 11:30 AM. Please arrive 15 min early.	2026,12,10,11,30	title: Appointment at City Clinic\nwords: Thu, 10 Dec at 11:30 AM\ndate: 2026-12-10\ntime: 11:30	3.60
+Qwen3.5-2B-Q4_K_M	ShopEasy: Your order will be delivered today by 9 PM. Track: shpe.in/x1	2026,12,8,21,0	title: Order delivery\nwords: today by 9 PM\ndate: 2026-12-08\ntime: 17:00	2.92
+Qwen3.5-2B-Q4_K_M	Rs 1,250 debited from A/c XX1234 on 08-Dec-26 at 09:14. Not you? Call 18001234567	none	title: None\nwords: None\ndate: 2026-12-08\ntime: none	2.67
+Qwen3.5-2B-Q4_K_M	Your OTP is 482913. Valid for 10 mins. Do not share.	none	title: OTP\nwords: 482913\ndate: 2026-12-08\ntime: none	2.88
+Qwen3.5-2B-Q4_K_M	Flight 6E 2041 BLR-DEL departs 15 Dec 06:40 hrs. Web check-in is open.	2026,12,15,6,40	title: Flight 6E 2041 BLR-DEL departs 15 Dec 06\nwords: 15 Dec 06:40 hrs. Web check-in is open.\ndate: 2026-12-15\ntime: 06:40	4.26
+Qwen3.5-2B-Q4_K_M	Reminder: Parent-teacher meeting on Saturday at 10 am in Hall B.	2026,12,12,10,0	title: Parent-teacher meeting\nwords: Saturday at 10 am\ndate: 2026-12-08\ntime: 10:00	3.03
+Qwen3.5-2B-Q4_K_M	Booked on 01 Dec. Your show is on 15 Dec at 7:00 pm, Screen 3.	2026,12,15,19,0	title: Booked on 01 Dec. Your show is on 15 Dec\nwords: 15 Dec at 7:00 pm\ndate: 2026-12-15\ntime: 19:00	3.76
+Qwen3.5-2B-Q4_K_M	Let's do dinner day after tomorrow around 8	2026,12,10,20,0	title: Dinner appointment\nwords: dinner day after tomorrow around 8\ndate: 2026-12-09\ntime: 20:00	3.02
+Qwen3.5-2B-Q4_K_M	Interview scheduled for Friday 11th December, 3 PM onwards. Carry your ID.	2026,12,11,15,0	title: Interview scheduled for Friday 11th Dec\nwords: Friday 11th Dec at 3 PM onwards\ndate: 2026-12-11\ntime: 15:00	3.46
+Qwen3.5-2B-Q4_K_M	Gas cylinder delivery slot: 9th Dec, morning 8-11. Keep the empty cylinder ready.	2026,12,9,8,0	title: Gas cylinder delivery slot\nwords: 9th Dec, morning 8-11\ndate: 2026-12-09\ntime: 08:00	3.28
+Qwen3.5-2B-Q4_K_M	Your electricity bill of Rs 1,840 is due on 20/12/2026. Pay at citypower.in	allday:2026,12,20	title: Electricity bill due\nwords: 20/12/2026\ndate: 2026-12-20\ntime: none	3.21
+Qwen3.5-2B-Q4_K_M	Thanks for visiting BookNook today! See you again.	none	title: Thank you message\nwords: Thanks for visiting BookNook today! See you again.\ndate: 2026-12-08\ntime: none	3.02
+Qwen3.5-2B-Q4_K_M	Mom: call me when you reach, dinner at 8.30 tonight	2026,12,8,20,30	title: Dinner at Mom's\nwords: 8:30 PM tonight\ndate: 2026-12-08\ntime: 20:30	3.16
+Qwen3.5-2B-Q4_K_M	Your cab is arriving at 6:15 AM tomorrow. Driver Ravi, KA01AB1234	2026,12,9,6,15	title: Cab arrival\nwords: 6:15 AM tomorrow\ndate: 2026-12-09\ntime: 06:15	3.07
+Qwen3.5-2B-Q4_K_M	Meeting moved to 3:30 today, same room	2026,12,8,15,30	title: Meeting moved to 3:30 today, same room\nwords: 3:30 today, same room\ndate: 2026-12-08\ntime: 15:30	3.45
+Qwen3.5-2B-Q4_K_M	Your BookNook parcel arrives Friday	allday:2026,12,11	title: BookNook parcel arrives\nwords: Friday\ndate: 2026-12-08\ntime: none	2.59
+Qwen3.5-2B-Q4_K_M	Payment of Rs 499 received. Thank you for banking with us.	none	title: Payment received\nwords: Payment of Rs 499 received. Thank you for banking with us.\ndate: 2026-12-08\ntime: none	3.06
+Qwen3.5-2B-Q4_K_M	Doctor said come on 17/12 at 10, bring old reports	2026,12,17,10,0	title: Appointment at Doctor's Office\nwords: 17/12 at 10\ndate: 2026-12-17\ntime: 10:00	3.29
+Qwen3.5-2B-Q4_K_M	Train 12627 departs SBC at 21:45 on 20-Dec. PNR 4512345678	2026,12,20,21,45	title: Train 12627 departs SBC at 21:45 on 20\nwords: 20-Dec at 21:45\ndate: 2026-12-20\ntime: 21:45	4.14
+Qwen3.5-2B-Q4_K_M	Your gym membership expires on 31 Dec 2026. Renew now.	allday:2026,12,31	title: Gym membership expires on 31 Dec 2026\nwords: 31 Dec 2026\ndate: 2026-12-31\ntime: none	3.40
+Qwen3.5-2B-Q4_K_M	Team lunch Friday 1pm at the usual place	2026,12,11,13,0	title: Team lunch\nwords: Friday 1pm at the usual place\ndate: 2026-12-08\ntime: 13:00	3.06
+Qwen3.5-2B-Q4_K_M	Pls come by 4 tmrw, we'll leave together	2026,12,9,16,0	title: Appointment\nwords: 4 tmrw\ndate: 2026-12-09\ntime: none	2.67
+Qwen3.5-2B-Q4_K_M	Your vaccination is due next Monday at 9:30 AM at Sunrise Clinic	2026,12,14,9,30	title: Vaccination at Sunrise Clinic\nwords: next Monday at 9:30 AM\ndate: 2026-12-15\ntime: 09:30	3.26
+SmolLM2-1.7B-Instruct-Q6_K	Dear Customer, your Volt Mobile technician visit is scheduled on 14-Dec-2026 between 10:00 AM - 12:00 PM. Ref VM88231.	2026,12,14,10,0	title: Volt Mobile technician visit\nwords: 14-Dec-2026 between 10:00 AM - 12:00 PM\ndate: 2026-12-14\ntime: 10:00	3.92
+SmolLM2-1.7B-Instruct-Q6_K	Hi, can we meet tomorrow at 5 for coffee?	2026,12,9,17,0	title: Coffee meeting\nwords: tomorrow at 5\ndate: 2026-12-15\ntime: 15:00	1.65
+SmolLM2-1.7B-Instruct-Q6_K	Your appointment at City Clinic is confirmed for Thu, 10 Dec at 11:30 AM. Please arrive 15 min early.	2026,12,10,11,30	title: Appointment at City Clinic\nwords: Thu 10 Dec at 11:30 AM\ndate: 2026-12-10\ntime: 11:30	2.40
+SmolLM2-1.7B-Instruct-Q6_K	ShopEasy: Your order will be delivered today by 9 PM. Track: shpe.in/x1	2026,12,8,21,0	title: Delivery of order\nwords: today by 9 PM\ndate: 2026-12-15\ntime: 21:00	1.79
+SmolLM2-1.7B-Instruct-Q6_K	Rs 1,250 debited from A/c XX1234 on 08-Dec-26 at 09:14. Not you? Call 18001234567	none	title: Rs 1,250 debited from A/c XX1234\nwords: 08-Dec-26 at 09:14\ndate: 2026-12-08\ntime: 17:14	3.05
+SmolLM2-1.7B-Instruct-Q6_K	Your OTP is 482913. Valid for 10 mins. Do not share.	none	title: OTP\nwords: 482913\ndate: 2026-12-08\ntime: 16:00	1.83
+SmolLM2-1.7B-Instruct-Q6_K	Flight 6E 2041 BLR-DEL departs 15 Dec 06:40 hrs. Web check-in is open.	2026,12,15,6,40	title: Flight 6E 2041 BLR-DEL\nwords: departs 15 Dec 06:40 hrs\ndate: 2026-12-15\ntime: 06:40	2.81
+SmolLM2-1.7B-Instruct-Q6_K	Reminder: Parent-teacher meeting on Saturday at 10 am in Hall B.	2026,12,12,10,0	title: Parent-teacher meeting\nwords: Saturday at 10 am in Hall B\ndate: 2026-12-13\ntime: 10:00	1.99
+SmolLM2-1.7B-Instruct-Q6_K	Booked on 01 Dec. Your show is on 15 Dec at 7:00 pm, Screen 3.	2026,12,15,19,0	title: Your show\nwords: 15 Dec at 7:00 pm, Screen 3\ndate: 2026-12-15\ntime: 19:00	2.28
+SmolLM2-1.7B-Instruct-Q6_K	Let's do dinner day after tomorrow around 8	2026,12,10,20,0	title: Dinner day after tomorrow\nwords: 8:00 PM\ndate: 2026-12-15\ntime: 20:00	1.89
+SmolLM2-1.7B-Instruct-Q6_K	Interview scheduled for Friday 11th December, 3 PM onwards. Carry your ID.	2026,12,11,15,0	title: Interview\nwords: Friday 11th December at 3 PM onwards\ndate: 2026-12-11\ntime: 15:00	1.94
+SmolLM2-1.7B-Instruct-Q6_K	Gas cylinder delivery slot: 9th Dec, morning 8-11. Keep the empty cylinder ready.	2026,12,9,8,0	title: Gas cylinder delivery\nwords: 9th Dec, morning 8-11\ndate: 2026-12-09\ntime: 08:00	2.03
+SmolLM2-1.7B-Instruct-Q6_K	Your electricity bill of Rs 1,840 is due on 20/12/2026. Pay at citypower.in	allday:2026,12,20	title: Electricity bill of Rs 1,840\nwords: citypower.in\ndate: 2026-12-20\ntime: none	1.90
+SmolLM2-1.7B-Instruct-Q6_K	Thanks for visiting BookNook today! See you again.	none	title: Thanks for visiting BookNook today\nwords: See you again\ndate: 2026-12-08\ntime: none	1.62
+SmolLM2-1.7B-Instruct-Q6_K	Mom: call me when you reach, dinner at 8.30 tonight	2026,12,8,20,30	title: Dinner at 8:30\nwords: 8:30\ndate: 2026-12-15\ntime: 16:30	1.95
+SmolLM2-1.7B-Instruct-Q6_K	Your cab is arriving at 6:15 AM tomorrow. Driver Ravi, KA01AB1234	2026,12,9,6,15	title: Cab arrival\nwords: Ravi, KA01AB1234\ndate: 2026-03-07\ntime: 06:15	1.98
+SmolLM2-1.7B-Instruct-Q6_K	Meeting moved to 3:30 today, same room	2026,12,8,15,30	title: Meeting moved to 3:30 today\nwords: same room\ndate: 2026-12-15\ntime: 15:30	1.86
+SmolLM2-1.7B-Instruct-Q6_K	Your BookNook parcel arrives Friday	allday:2026,12,11	title: BookNook parcel\nwords: Fri 6 Mar at 4:15 PM\ndate: 2026-03-06\ntime: 16:15	2.11
+SmolLM2-1.7B-Instruct-Q6_K	Payment of Rs 499 received. Thank you for banking with us.	none	title: Payment of Rs 499\nwords: Thank you for banking with us\ndate: 2026-12-08\ntime: none	1.77
+SmolLM2-1.7B-Instruct-Q6_K	Doctor said come on 17/12 at 10, bring old reports	2026,12,17,10,0	title: Old reports\nwords: bring old reports\ndate: 2026-12-17\ntime: 10:00	1.69
+SmolLM2-1.7B-Instruct-Q6_K	Train 12627 departs SBC at 21:45 on 20-Dec. PNR 4512345678	2026,12,20,21,45	title: Train 12627\nwords: departs SBC at 21:45\ndate: 2026-12-20\ntime: 21:45	2.38
+SmolLM2-1.7B-Instruct-Q6_K	Your gym membership expires on 31 Dec 2026. Renew now.	allday:2026,12,31	title: Renew gym membership\nwords: 31 Dec 2026\ndate: 2026-12-31\ntime: none	1.72
+SmolLM2-1.7B-Instruct-Q6_K	Team lunch Friday 1pm at the usual place	2026,12,11,13,0	title: Team lunch\nwords: Friday at 1pm\ndate: 2026-12-12\ntime: 13:00	1.64
+SmolLM2-1.7B-Instruct-Q6_K	Pls come by 4 tmrw, we'll leave together	2026,12,9,16,0	title: Together\nwords: 4 tmrw\ndate: 2026-12-13\ntime: none	1.51
+SmolLM2-1.7B-Instruct-Q6_K	Your vaccination is due next Monday at 9:30 AM at Sunrise Clinic	2026,12,14,9,30	title: Vaccination\nwords: Sunrise Clinic at 9:30 AM\ndate: 2026-12-13\ntime: 09:30	2.01

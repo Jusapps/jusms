@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="17 17 74 74">
+  <!-- Jusms: a message bubble holding three sorted, colour-coded rows, with a check badge (kept safe). -->
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#5566E8"/>
+      <stop offset="1" stop-color="#2B37A6"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" fill="url(#bg)"/>
+  <!-- bubble: rounded body with a tail at the lower left -->
+  <path fill="#FFFFFF" d="M41,30 H67 A12,12 0 0 1 79,42 V58 A12,12 0 0 1 67,70 H50 L37,80 L39,70 A12,12 0 0 1 29,58 V42 A12,12 0 0 1 41,30 Z"/>
+  <!-- three sorted rows, each a category colour -->
+  <rect x="37" y="39" width="30" height="5" rx="2.5" fill="#3446C2"/>
+  <rect x="37" y="47.5" width="22" height="5" rx="2.5" fill="#14A38B"/>
+  <rect x="37" y="56" width="14" height="5" rx="2.5" fill="#F2A516"/>
+  <!-- keeper badge: a ring of the background, then the check -->
+  <circle cx="72" cy="68" r="11.5" fill="#2F3BAE"/>
+  <circle cx="72" cy="68" r="9" fill="#FFFFFF"/>
+  <path fill="none" stroke="#3446C2" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" d="M67.8,68.2 L70.9,71.2 L76.4,65.3"/>
+</svg>

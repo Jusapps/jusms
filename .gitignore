@@ -1,0 +1,17 @@
+.gradle/
+build/
+jusms/build/
+jusms/.cxx/
+local.properties
+.idea/
+*.iml
+.kotlin/
+captures/
+
+# Release signing: never commit keys or their passwords.
+keystore.properties
+*.jks
+*.keystore
+
+# Message backups hold private texts.
+*.smsbak

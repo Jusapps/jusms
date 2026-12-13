@@ -1,0 +1,7 @@
+/* Only the JNI entry points leave libsmsllm.so; everything else is internal. */
+{
+  global:
+    Java_*;
+  local:
+    *;
+};

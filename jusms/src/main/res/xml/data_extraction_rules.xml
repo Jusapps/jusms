@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Android 12 and later. Cloud backup: none (messages and their copies, such
+  as the search index, never go to anyone's cloud; the app's own encrypted
+  backups are the way to keep a copy). Moving to a new phone, cable or
+  Wi-Fi, takes everything but the automatic-backup set-up, whose key is
+  locked to this phone's keystore (it's set up again there).
+-->
+<data-extraction-rules>
+    <cloud-backup>
+        <exclude domain="root" path="." />
+        <exclude domain="file" path="." />
+        <exclude domain="database" path="." />
+        <exclude domain="sharedpref" path="." />
+        <exclude domain="external" path="." />
+    </cloud-backup>
+    <device-transfer>
+        <include domain="database" path="." />
+        <include domain="sharedpref" path="." />
+        <exclude domain="sharedpref" path="backup.xml" />
+    </device-transfer>
+</data-extraction-rules>

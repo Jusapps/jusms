@@ -1,0 +1,4 @@
+<resources>
+    <!-- The page colour (Theme.kt Light.background / Dark.background). -->
+    <color name="window_bg">#F8F8FA</color>
+</resources>

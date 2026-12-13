@@ -1,0 +1,13 @@
+<resources>
+    <!-- Follows the phone's dark mode. The window background is the app's own
+         page colour, so nothing light shows while the app starts or between
+         screens (the app sets it again at run time for pure black). -->
+    <style name="Theme.Jusms" parent="android:Theme.DeviceDefault.DayNight">
+        <item name="android:windowActionBar">false</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowBackground">@color/window_bg</item>
+        <item name="android:colorBackground">@color/window_bg</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+    </style>
+</resources>

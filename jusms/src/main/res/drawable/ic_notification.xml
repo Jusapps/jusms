@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Status bar: the icon's bubble with its rows cut out (white only, as Android requires). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp" android:viewportWidth="24" android:viewportHeight="24">
+    <group android:scaleX="0.4" android:scaleY="0.4" android:translateX="-9.6" android:translateY="-10">
+        <path android:fillColor="#FFFFFFFF" android:fillType="evenOdd"
+            android:pathData="M41,30H67A12,12 0,0 1,79 42V58A12,12 0,0 1,67 70H50L37,80L39,70A12,12 0,0 1,29 58V42A12,12 0,0 1,41 30Z
+                M39.5,39h25a2.5,2.5 0,0 1,0 5h-25a2.5,2.5 0,0 1,0 -5z
+                M39.5,47.5h17a2.5,2.5 0,0 1,0 5h-17a2.5,2.5 0,0 1,0 -5z
+                M39.5,56h9a2.5,2.5 0,0 1,0 5h-9a2.5,2.5 0,0 1,0 -5z" />
+    </group>
+</vector>
